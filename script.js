@@ -53,4 +53,7 @@ function createBackgroundEffect() {
 }
 
 // Tạo hiệu ứng nền mỗi 0.8-1.6 giây
-setInterval(createBackgroundEffect, Math.random() * 400 + 600);
+setInterval(createBackgroundEffect, Math.random() * 800 + 600);
+setInterval(createBackgroundEffect, Math.random() * 800 + 600);
+setInterval(createBackgroundEffect, Math.random() * 800 + 600);
+setInterval(createBackgroundEffect, Math.random() * 800 + 600);
